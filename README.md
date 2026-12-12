@@ -24,7 +24,7 @@
 
 🔗  [LinkedIn](https://www.linkedin.com/in/berenika-ahmetaj/)
 
-🦋 [Portfolio](https://www.verynika.com/)
+
 
  
 
